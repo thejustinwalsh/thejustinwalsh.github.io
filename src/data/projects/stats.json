@@ -12,14 +12,14 @@
     "lastActivity": "2025-05-12"
   },
   "react-concurrent-store": {
-    "order": 71,
+    "order": 78,
     "stars": 50,
     "npmDownloads": 0,
-    "lastActivity": "2026-09-16"
+    "lastActivity": "2026-12-24"
   },
   "defold-xmath": {
-    "order": 67,
-    "stars": 36,
+    "order": 57,
+    "stars": 37,
     "npmDownloads": 0,
     "lastActivity": "2026-07-11"
   },
@@ -48,15 +48,15 @@
     "lastActivity": "2024-11-05"
   },
   "react-uxp-spectrum": {
-    "order": 16,
+    "order": 17,
     "stars": 12,
-    "npmDownloads": 64,
+    "npmDownloads": 193,
     "lastActivity": "2022-10-30"
   },
   "uxp-types": {
     "order": 21,
     "stars": 12,
-    "npmDownloads": 87,
+    "npmDownloads": 60,
     "lastActivity": "2023-06-19"
   },
   "defold-zzfx": {
@@ -78,10 +78,10 @@
     "lastActivity": "2021-07-26"
   },
   "three-flatland": {
-    "order": 84,
-    "stars": 36,
+    "order": 83,
+    "stars": 38,
     "npmDownloads": 0,
-    "lastActivity": "2026-10-19"
+    "lastActivity": "2026-12-24"
   },
   "flash-player-target-extension": {
     "order": 8,
@@ -98,20 +98,20 @@
   "react-defold": {
     "order": 11,
     "stars": 3,
-    "npmDownloads": 5,
+    "npmDownloads": 19,
     "lastActivity": "2021-12-13"
   },
   "catchy-links": {
-    "order": 11,
-    "stars": 3,
+    "order": 10,
+    "stars": 2,
     "npmDownloads": 0,
     "lastActivity": "2021-09-07"
   },
   "tubetape": {
-    "order": 15,
+    "order": 35,
     "stars": 2,
     "npmDownloads": 0,
-    "lastActivity": "2026-02-03"
+    "lastActivity": "2026-12-24"
   },
   "web3-wallet-functions": {
     "order": 5,
@@ -120,10 +120,10 @@
     "lastActivity": "2024-10-30"
   },
   "infinistg": {
-    "order": 10,
+    "order": 30,
     "stars": 2,
     "npmDownloads": 0,
-    "lastActivity": "2025-01-01"
+    "lastActivity": "2026-12-24"
   },
   "dev-challenges": {
     "order": 10,
@@ -132,16 +132,16 @@
     "lastActivity": "2021-02-22"
   },
   "zzfx-studio": {
-    "order": 51,
+    "order": 40,
     "stars": 13,
     "npmDownloads": 0,
     "lastActivity": "2026-08-07"
   },
   "hyper-space-wave": {
-    "order": 4,
+    "order": 24,
     "stars": 1,
     "npmDownloads": 0,
-    "lastActivity": "2025-12-19"
+    "lastActivity": "2026-12-24"
   },
   "dice-caster": {
     "order": 4,
@@ -224,7 +224,7 @@
   "protoparse": {
     "order": 3,
     "stars": 0,
-    "npmDownloads": 5,
+    "npmDownloads": 8,
     "lastActivity": "2022-03-23"
   },
   "sol-souls-afterlife": {
@@ -246,16 +246,16 @@
     "lastActivity": "2017-06-08"
   },
   "ts-defold-create": {
-    "order": 106,
-    "stars": 98,
-    "npmDownloads": 11,
+    "order": 105,
+    "stars": 97,
+    "npmDownloads": 29,
     "lastActivity": "2025-02-18"
   },
   "noron": {
-    "order": 18,
+    "order": 34,
     "stars": 1,
     "npmDownloads": 0,
-    "lastActivity": "2026-06-24"
+    "lastActivity": "2026-12-24"
   },
   "claude-ghostty-notify": {
     "order": 13,
@@ -270,10 +270,10 @@
     "lastActivity": "2026-03-25"
   },
   "claude-restruct-plugin": {
-    "order": 1,
+    "order": 21,
     "stars": 1,
     "npmDownloads": 0,
-    "lastActivity": "2026-04-10"
+    "lastActivity": "2026-12-24"
   },
   "claude-plugins": {
     "order": 1,
@@ -282,22 +282,22 @@
     "lastActivity": "2026-04-10"
   },
   "middle": {
-    "order": 8,
+    "order": 4,
     "stars": 1,
     "npmDownloads": 0,
     "lastActivity": "2026-06-24"
   },
   "react-three-nativescript": {
-    "order": 9,
+    "order": 27,
     "stars": 4,
     "npmDownloads": 0,
-    "lastActivity": "2026-06-03"
+    "lastActivity": "2026-12-24"
   },
   "nvidiagameworks-kaolin": {
-    "order": 5229,
-    "stars": 5198,
-    "npmDownloads": 0,
-    "lastActivity": "2026-10-25"
+    "order": 5237,
+    "stars": 5205,
+    "npmDownloads": 32,
+    "lastActivity": "2026-12-16"
   },
   "autodeskgames-stingray-plugin": {
     "order": 39,
@@ -306,51 +306,75 @@
     "lastActivity": "2017-11-23"
   },
   "side-piece": {
-    "order": 19,
+    "order": 23,
     "stars": 0,
-    "npmDownloads": 5,
-    "lastActivity": "2026-08-26"
+    "npmDownloads": 10,
+    "lastActivity": "2026-11-16"
   },
   "anomie": {
-    "order": 15,
+    "order": 10,
     "stars": 0,
     "npmDownloads": 0,
     "lastActivity": "2026-09-02"
   },
   "yamadori": {
-    "order": 19,
+    "order": 15,
     "stars": 0,
     "npmDownloads": 0,
     "lastActivity": "2026-10-15"
   },
   "r3act": {
-    "order": 20,
+    "order": 16,
     "stars": 0,
     "npmDownloads": 0,
     "lastActivity": "2026-10-24"
   },
   "gh-wat-dis": {
-    "order": 56,
+    "order": 45,
     "stars": 0,
-    "npmDownloads": 26,
+    "npmDownloads": 16,
     "lastActivity": "2026-10-22"
   },
   "physics-of-design": {
     "order": 22,
     "stars": 0,
     "npmDownloads": 0,
-    "lastActivity": "2026-11-09"
+    "lastActivity": "2026-12-22"
   },
   "projectmp4": {
-    "order": 22,
+    "order": 18,
     "stars": 0,
     "npmDownloads": 0,
     "lastActivity": "2026-11-11"
   },
   "opencode-lazers": {
-    "order": 58,
+    "order": 74,
+    "stars": 2,
+    "npmDownloads": 1012,
+    "lastActivity": "2026-12-23"
+  },
+  "hylo": {
+    "order": 56,
+    "stars": 2,
+    "npmDownloads": 0,
+    "lastActivity": "2026-12-27"
+  },
+  "stream": {
+    "order": 27,
     "stars": 0,
     "npmDownloads": 0,
-    "lastActivity": "2026-11-16"
+    "lastActivity": "2026-12-23"
+  },
+  "yacht-club": {
+    "order": 23,
+    "stars": 0,
+    "npmDownloads": 0,
+    "lastActivity": "2026-12-24"
+  },
+  "pixi-react-hooks": {
+    "order": 23,
+    "stars": 0,
+    "npmDownloads": 0,
+    "lastActivity": "2026-12-24"
   }
 }
